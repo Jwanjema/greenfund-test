@@ -1,0 +1,212 @@
+.badges-page {
+  padding: var(--spacing-6);
+}
+
+.badges-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--spacing-8);
+}
+
+.badges-title {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-2);
+}
+
+.badges-subtitle {
+  color: var(--color-text-secondary);
+  font-size: var(--text-base);
+}
+
+.badges-stats {
+  display: flex;
+  gap: var(--spacing-6);
+}
+
+.badges-stat {
+  text-align: center;
+  padding: var(--spacing-4);
+  background: var(--color-background-card);
+  border-radius: var(--radius-lg);
+  min-width: 120px;
+}
+
+.badges-stat__value {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-1);
+}
+
+.badges-stat__label {
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+}
+
+.badges-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-6);
+  gap: var(--spacing-4);
+  flex-wrap: wrap;
+}
+
+.badges-search {
+  position: relative;
+  flex: 1;
+  max-width: 400px;
+}
+
+.badges-search__icon {
+  position: absolute;
+  left: var(--spacing-3);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-secondary);
+}
+
+.badges-search__input {
+  width: 100%;
+  padding: var(--spacing-3) var(--spacing-3) var(--spacing-3) var(--spacing-10);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-border);
+  background: var(--color-background-alt);
+  color: var(--color-text-primary);
+  font-size: var(--text-sm);
+  transition: all 0.2s ease;
+}
+
+.badges-search__input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 2px var(--color-primary-light);
+}
+
+.badges-filter {
+  display: flex;
+  gap: var(--spacing-2);
+  background: var(--color-background-alt);
+  padding: var(--spacing-1);
+  border-radius: var(--radius-lg);
+}
+
+.badges-filter .btn {
+  padding: var(--spacing-2) var(--spacing-4);
+  font-size: var(--text-sm);
+}
+
+.badges-filter .btn.is-active {
+  background: var(--color-primary);
+  color: var(--color-white);
+}
+
+.badges-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: var(--spacing-6);
+}
+
+.badges-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: var(--spacing-12);
+  background: var(--color-background-card);
+  border-radius: var(--radius-lg);
+  color: var(--color-text-secondary);
+}
+
+.badges-empty__icon {
+  font-size: var(--text-4xl);
+  color: var(--color-text-tertiary);
+  margin-bottom: var(--spacing-4);
+}
+
+.badges-empty h3 {
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-2);
+}
+
+.badges-empty p {
+  color: var(--color-text-secondary);
+}
+
+/* Tablet and below */
+@media (max-width: 1024px) {
+  .badges-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: var(--spacing-4);
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .badges-page {
+    padding: var(--spacing-4);
+  }
+
+  .badges-header {
+    flex-direction: column;
+    gap: var(--spacing-6);
+    margin-bottom: var(--spacing-6);
+  }
+
+  .badges-stats {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .badges-stat {
+    flex: 1;
+    padding: var(--spacing-3);
+  }
+
+  .badges-stat__value {
+    font-size: var(--text-xl);
+  }
+
+  .badges-filters {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--spacing-3);
+    margin-bottom: var(--spacing-4);
+  }
+
+  .badges-search {
+    max-width: none;
+  }
+
+  .badges-filter {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+  }
+
+  .badges-filter .btn {
+    flex: 1;
+    justify-content: center;
+    white-space: nowrap;
+    padding: var(--spacing-2) var(--spacing-2);
+  }
+}
+
+/* Small mobile adjustments */
+@media (max-width: 480px) {
+  .badges-filter {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-2);
+  }
+
+  .badges-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .badges-empty {
+    padding: var(--spacing-6);
+  }
+}

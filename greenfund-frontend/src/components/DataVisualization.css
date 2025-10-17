@@ -1,0 +1,16 @@
+.data-visualization {
+  background: var(--surface-2);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+.visualization-section {
+  margin-bottom: 2rem;
+  background: var(--surface-3);
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+.visualization-section h3 {
+  margin-bottom: 1rem;
+  color: var(--primary);
+}

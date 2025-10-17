@@ -1,0 +1,54 @@
+.alert-system {
+  background: var(--surface-2);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+.alerts-list {
+  margin-top: 1.5rem;
+  display: grid;
+  gap: 1rem;
+}
+.alert-card {
+  padding: 1.5rem;
+  background: var(--surface-3);
+  border-radius: 12px;
+  border-left: 4px solid var(--primary);
+  box-shadow: var(--shadow-xs);
+}
+.alert-card.weather {
+  border-color: var(--info);
+}
+.alert-card.maintenance {
+  border-color: var(--warning);
+}
+.alert-card.market {
+  border-color: var(--success);
+}
+.alert-card.event {
+  border-color: var(--primary);
+}
+.alert-card .alert-meta {
+  display: flex;
+  gap: 2rem;
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  color: var(--text-2);
+}
+.alert-card .alert-type {
+  text-transform: capitalize;
+  font-weight: bold;
+}
+.alert-recommendations {
+  margin-top: 1rem;
+  padding-left: 1.5rem;
+}
+.alert-recommendations li {
+  margin-bottom: 0.5rem;
+  color: var(--text-2);
+}
+.no-alerts {
+  color: var(--text-2);
+  font-style: italic;
+  padding: 1rem;
+}

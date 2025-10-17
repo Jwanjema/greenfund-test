@@ -1,0 +1,365 @@
+/* SoilAnalysis.css */
+
+/* Page Layout */
+.soil-page {
+  width: 100%;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.soil-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--sp-8);
+}
+
+.soil-title {
+  font-size: var(--fs-3xl);
+  font-weight: var(--fw-bold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.soil-subtitle {
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+  margin-top: var(--sp-2);
+  max-width: 600px;
+}
+
+/* Main Grid Layout */
+.soil-grid {
+  display: grid;
+  gap: var(--sp-8);
+  grid-template-columns: 2fr 1fr;
+}
+
+@media (max-width: 1024px) {
+  .soil-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Analysis Panel */
+.soil-panel {
+  background-color: var(--background-secondary);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-light);
+  overflow: hidden;
+}
+
+.soil-panel__header {
+  padding: var(--sp-6);
+  border-bottom: 1px solid var(--border-light);
+}
+
+.soil-panel__title {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+.soil-panel__subtitle {
+  font-size: var(--fs-base);
+  color: var(--text-secondary);
+  margin-top: var(--sp-2);
+}
+
+.soil-panel__content {
+  padding: var(--sp-6);
+}
+
+/* Image Upload Area */
+.soil-upload {
+  border: 2px dashed var(--border-medium);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-8);
+  text-align: center;
+  cursor: pointer;
+  transition: all var(--transition-base);
+}
+
+.soil-upload:hover {
+  border-color: var(--primary-green-500);
+  background-color: var(--primary-green-50);
+}
+
+.soil-upload__icon {
+  font-size: var(--fs-5xl);
+  color: var(--text-tertiary);
+  margin-bottom: var(--sp-4);
+}
+
+.soil-upload__text {
+  font-size: var(--fs-base);
+  color: var(--text-secondary);
+}
+
+.soil-upload__help {
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+  margin-top: var(--sp-2);
+}
+
+/* Results Display */
+.soil-results {
+  padding: var(--sp-6);
+}
+
+.soil-results__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-6);
+}
+
+.soil-results__item {
+  background-color: var(--background-tertiary);
+  padding: var(--sp-4);
+  border-radius: var(--radius-lg);
+}
+
+.soil-results__label {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--sp-2);
+}
+
+.soil-results__value {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+}
+
+.soil-results__unit {
+  font-size: var(--fs-sm);
+  color: var(--text-tertiary);
+  margin-left: var(--sp-1);
+}
+
+/* Historical Scans */
+.soil-history {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-6);
+}
+
+/* Soil Scan Card */
+.soilscan-card {
+  background-color: var(--background-secondary);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-light);
+  padding: var(--sp-6);
+  transition: all var(--transition-base);
+}
+
+.soilscan-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.soilscan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--sp-4);
+}
+
+.soilscan-title {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.soilscan-date {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.soilscan-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-4);
+}
+
+.soilscan-metric {
+  background-color: var(--background-tertiary);
+  padding: var(--sp-3);
+  border-radius: var(--radius-lg);
+}
+
+.soilscan-label {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin-bottom: var(--sp-1);
+}
+
+.soilscan-value {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-semibold);
+  color: var(--primary-green-500);
+}
+
+.soilscan-reco {
+  grid-column: 1 / -1;
+  margin-top: var(--sp-4);
+  padding: var(--sp-4);
+  background-color: var(--primary-green-50);
+  border-radius: var(--radius-lg);
+  color: var(--primary-green-700);
+}
+
+/* Empty States */
+.soil-empty {
+  text-align: center;
+  padding: var(--sp-12);
+  color: var(--text-secondary);
+}
+
+.soil-empty__icon {
+  font-size: var(--fs-5xl);
+  color: var(--text-tertiary);
+  margin-bottom: var(--sp-4);
+}
+
+.soil-empty h3 {
+  font-size: var(--fs-xl);
+  color: var(--text-primary);
+  margin: 0 0 var(--sp-2);
+}
+
+.soil-empty p {
+  color: var(--text-secondary);
+  margin-bottom: var(--sp-6);
+}
+
+/* Loading States */
+.soil-loading {
+  text-align: center;
+  padding: var(--sp-12);
+  color: var(--text-secondary);
+}
+
+.soil-loading__spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid var(--primary-green-100);
+  border-top-color: var(--primary-green-500);
+  border-radius: 50%;
+  margin: 0 auto var(--sp-4);
+  animation: spin 1s linear infinite;
+}
+
+/* Analysis Progress */
+.soil-progress {
+  margin-top: var(--sp-6);
+}
+
+.soil-progress__bar {
+  height: 4px;
+  background-color: var(--background-tertiary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-bottom: var(--sp-2);
+}
+
+.soil-progress__fill {
+  height: 100%;
+  background-color: var(--primary-green-500);
+  transition: width var(--transition-base);
+}
+
+.soil-progress__text {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+/* Button Styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--radius-lg);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  border: 1px solid transparent;
+}
+
+.btn--primary {
+  background-color: var(--primary-green-500);
+  color: white;
+}
+
+.btn--primary:hover {
+  background-color: var(--primary-green-600);
+}
+
+.btn--secondary {
+  background-color: var(--background-tertiary);
+  color: var(--text-primary);
+  border-color: var(--border-light);
+}
+
+.btn--secondary:hover {
+  background-color: var(--gray-200);
+  border-color: var(--border-medium);
+}
+
+/* Dark Mode Adjustments */
+@media (prefers-color-scheme: dark) {
+  .soil-upload:hover {
+    background-color: var(--primary-green-900);
+  }
+
+  .soilscan-reco {
+    background-color: var(--primary-green-900);
+  }
+
+  .btn--secondary:hover {
+    background-color: var(--gray-700);
+  }
+
+  .soil-progress__bar {
+    background-color: var(--gray-700);
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .soil-header {
+    flex-direction: column;
+    text-align: left;
+  }
+
+  .soil-panel {
+    padding: var(--sp-4);
+  }
+
+  .soil-results__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .soilscan-grid {
+    grid-template-columns: 1fr;
+  }
+}

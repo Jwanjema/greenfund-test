@@ -1,0 +1,264 @@
+.credits-page {
+  padding: var(--spacing-6);
+}
+
+.credits-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-6);
+}
+
+.credits-title {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-2);
+}
+
+.credits-subtitle {
+  color: var(--color-text-secondary);
+}
+
+.credits-overview {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--spacing-6);
+  margin-bottom: var(--spacing-6);
+}
+
+/* Tablet and below */
+@media (max-width: 1024px) {
+  .credits-overview {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-4);
+  }
+
+  .credits-chart {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .credits-chart__container {
+    min-width: 500px;
+  }
+}
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .credits-page {
+    padding: var(--spacing-4);
+  }
+
+  .credits-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-4);
+  }
+
+  .credits-header .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .credits-card {
+    padding: var(--spacing-4);
+  }
+
+  .credits-card__actions {
+    flex-direction: column;
+  }
+
+  .credits-card__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .credits-chart__header {
+    flex-direction: column;
+    gap: var(--spacing-4);
+  }
+
+  .credits-chart__actions {
+    width: 100%;
+    flex-direction: column;
+    gap: var(--spacing-2);
+  }
+
+  .credits-chart__period {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .credits-chart__period .btn {
+    flex: 1;
+    justify-content: center;
+  }
+
+  .credits-marketplace {
+    padding: var(--spacing-4);
+  }
+
+  .credits-marketplace__header {
+    flex-direction: column;
+    gap: var(--spacing-4);
+  }
+
+  .credits-marketplace__header .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .credits-marketplace__empty {
+    padding: var(--spacing-6);
+  }
+}
+
+.credits-card {
+  background: var(--color-background-card);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.credits-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-4);
+}
+
+.credits-card__title {
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.credits-card__trend {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-1);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  padding: var(--spacing-1) var(--spacing-2);
+  border-radius: var(--radius-full);
+}
+
+.credits-card__trend.positive {
+  color: var(--color-success);
+  background: var(--color-success-light);
+}
+
+.credits-card__trend.negative {
+  color: var(--color-error);
+  background: var(--color-error-light);
+}
+
+.credits-card__value {
+  font-size: var(--text-3xl);
+  font-weight: var(--font-bold);
+  color: var(--color-text-primary);
+  margin: var(--spacing-4) 0 var(--spacing-2);
+}
+
+.credits-card__info {
+  color: var(--color-text-secondary);
+  font-size: var(--text-sm);
+  margin-bottom: var(--spacing-4);
+}
+
+.credits-card__description {
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-6);
+}
+
+.credits-card__actions {
+  display: flex;
+  gap: var(--spacing-2);
+}
+
+.credits-chart {
+  background: var(--color-background-card);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.credits-chart__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-6);
+}
+
+.credits-chart__title {
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+}
+
+.credits-chart__actions {
+  display: flex;
+  gap: var(--spacing-4);
+}
+
+.credits-chart__period {
+  display: flex;
+  gap: var(--spacing-1);
+  background: var(--color-background-alt);
+  padding: var(--spacing-1);
+  border-radius: var(--radius-md);
+}
+
+.credits-chart__period .btn {
+  padding: var(--spacing-1) var(--spacing-3);
+}
+
+.credits-marketplace {
+  background: var(--color-background-card);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-6);
+  box-shadow: var(--shadow-sm);
+}
+
+.credits-marketplace__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-6);
+}
+
+.credits-marketplace__title {
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.credits-marketplace__empty {
+  text-align: center;
+  padding: var(--spacing-12);
+  color: var(--color-text-secondary);
+}
+
+.credits-marketplace__empty-icon {
+  font-size: var(--text-4xl);
+  color: var(--color-text-tertiary);
+  margin-bottom: var(--spacing-4);
+}
+
+.credits-marketplace__empty h3 {
+  font-size: var(--text-lg);
+  font-weight: var(--font-semibold);
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-2);
+}
+
+.credits-marketplace__empty p {
+  margin-bottom: var(--spacing-6);
+}

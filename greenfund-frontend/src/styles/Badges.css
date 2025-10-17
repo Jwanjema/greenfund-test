@@ -1,0 +1,312 @@
+/* Badges.css */
+
+.badges-page {
+  width: 100%;
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Header */
+.badges-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--sp-8);
+}
+
+.badges-title {
+  font-size: var(--fs-3xl);
+  font-weight: var(--fw-bold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.badges-subtitle {
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+  margin-top: var(--sp-2);
+}
+
+/* Stats Section */
+.badges-stats {
+  display: flex;
+  gap: var(--sp-6);
+}
+
+.badges-stat {
+  padding: var(--sp-4) var(--sp-6);
+  background-color: var(--background-secondary);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-light);
+  text-align: center;
+  min-width: 120px;
+}
+
+.badges-stat__value {
+  font-size: var(--fs-3xl);
+  font-weight: var(--fw-bold);
+  color: var(--primary-green-500);
+  line-height: var(--lh-none);
+}
+
+.badges-stat__label {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+  margin-top: var(--sp-1);
+}
+
+/* Filters Section */
+.badges-filters {
+  margin-bottom: var(--sp-8);
+  display: flex;
+  gap: var(--sp-6);
+  flex-wrap: wrap;
+}
+
+.badges-search {
+  position: relative;
+  flex: 1;
+  min-width: 280px;
+}
+
+.badges-search__icon {
+  position: absolute;
+  left: var(--sp-4);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-tertiary);
+}
+
+.badges-search__input {
+  width: 100%;
+  padding: var(--sp-3) var(--sp-3) var(--sp-3) var(--sp-10);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-lg);
+  font-size: var(--fs-base);
+  transition: all var(--transition-base);
+  background-color: var(--background-secondary);
+  color: var(--text-primary);
+}
+
+.badges-search__input:focus {
+  border-color: var(--primary-green-500);
+  box-shadow: 0 0 0 2px var(--primary-green-100);
+  outline: none;
+}
+
+.badges-filter {
+  display: flex;
+  gap: var(--sp-2);
+}
+
+.badges-filter .btn.is-active {
+  background-color: var(--primary-green-500);
+  color: white;
+  border-color: var(--primary-green-500);
+}
+
+/* Badges Grid */
+.badges-grid {
+  display: grid;
+  gap: var(--sp-6);
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+
+/* Empty State */
+.badges-empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: var(--sp-12);
+  background-color: var(--background-secondary);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-light);
+}
+
+.badges-empty__icon {
+  font-size: var(--fs-5xl);
+  color: var(--text-tertiary);
+  margin-bottom: var(--sp-4);
+}
+
+.badges-empty h3 {
+  font-size: var(--fs-xl);
+  color: var(--text-primary);
+  margin: 0 0 var(--sp-2);
+}
+
+.badges-empty p {
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* Button Styles */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-2);
+  padding: var(--sp-2) var(--sp-4);
+  border-radius: var(--radius-lg);
+  font-size: var(--fs-sm);
+  font-weight: var(--fw-medium);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  border: 1px solid transparent;
+}
+
+.btn--primary {
+  background-color: var(--primary-green-500);
+  color: white;
+}
+
+.btn--primary:hover {
+  background-color: var(--primary-green-600);
+}
+
+.btn--secondary {
+  background-color: var(--background-tertiary);
+  color: var(--text-primary);
+  border-color: var(--border-light);
+}
+
+.btn--secondary:hover {
+  background-color: var(--gray-200);
+  border-color: var(--border-medium);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Badge Card Styles */
+.badge-card {
+  background-color: var(--background-secondary);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-light);
+  padding: var(--sp-6);
+  transition: all var(--transition-base);
+}
+
+.badge-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.badge-card__header {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-4);
+}
+
+.badge-card__icon {
+  width: 48px;
+  height: 48px;
+  border-radius: var(--radius-lg);
+  background-color: var(--primary-green-100);
+  color: var(--primary-green-600);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--fs-2xl);
+}
+
+.badge-card__title {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.badge-card__level {
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+.badge-card__description {
+  color: var(--text-secondary);
+  margin: 0 0 var(--sp-4);
+  line-height: var(--lh-relaxed);
+}
+
+.badge-card__progress {
+  margin-top: var(--sp-4);
+}
+
+.badge-card__progress-bar {
+  height: 6px;
+  background-color: var(--background-tertiary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.badge-card__progress-fill {
+  height: 100%;
+  background-color: var(--primary-green-500);
+  border-radius: var(--radius-full);
+  transition: width var(--transition-base);
+}
+
+.badge-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: var(--sp-4);
+  padding-top: var(--sp-4);
+  border-top: 1px solid var(--border-light);
+  font-size: var(--fs-sm);
+  color: var(--text-secondary);
+}
+
+/* Dark Mode Adjustments */
+@media (prefers-color-scheme: dark) {
+  .badge-card__icon {
+    background-color: var(--primary-green-900);
+    color: var(--primary-green-300);
+  }
+
+  .btn--secondary:hover {
+    background-color: var(--gray-700);
+  }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .badges-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--sp-6);
+  }
+
+  .badges-stats {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .badges-filters {
+    flex-direction: column;
+  }
+
+  .badges-filter {
+    width: 100%;
+    justify-content: stretch;
+  }
+
+  .badges-filter .btn {
+    flex: 1;
+    justify-content: center;
+  }
+}
+
+/* Progress Bar Color Variations */
+.badge-card__progress-fill--gold {
+  background-color: #fbbf24;
+}
+
+.badge-card__progress-fill--silver {
+  background-color: #94a3b8;
+}
+
+.badge-card__progress-fill--bronze {
+  background-color: #b45309;
+}

@@ -1,0 +1,342 @@
+.farm-management {
+  padding: 1.5rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background: var(--surface-background);
+}
+
+.management-tabs {
+  display: flex;
+  gap: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 0.5rem;
+  background: var(--surface-background-alt);
+  color: var(--text-color);
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab:hover {
+  background: var(--surface-background-hover);
+}
+
+.tab.active {
+  background: var(--primary-color);
+  color: white;
+}
+
+.management-content {
+  flex: 1;
+  overflow-y: auto;
+}
+
+/* Plot Map Styles */
+.plot-map {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 1.5rem;
+  height: 100%;
+}
+
+.map-container {
+  width: 100%;
+  height: 100%;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.plot-list {
+  padding: 1rem;
+  background: var(--surface-background-alt);
+  border-radius: 0.5rem;
+  overflow-y: auto;
+}
+
+.plot-card {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: var(--surface-background);
+  border-radius: 0.5rem;
+  border-left: 4px solid;
+}
+
+.plot-card.active { border-color: #4CAF50; }
+.plot-card.planned { border-color: #2196F3; }
+.plot-card.fallow { border-color: #FFC107; }
+
+.plot-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  margin: 0.5rem 0;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.info-item label {
+  font-size: 0.875rem;
+  color: var(--text-color-light);
+}
+
+.plot-dates {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border-color);
+}
+
+/* Crop Calendar Styles */
+.crop-calendar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.calendar-overview {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1.5rem;
+}
+
+.crops-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.crop-card {
+  padding: 1rem;
+  background: var(--surface-background-alt);
+  border-radius: 0.5rem;
+}
+
+.progress-bar {
+  height: 4px;
+  background: var(--surface-background);
+  border-radius: 2px;
+  margin-top: 0.5rem;
+}
+
+.progress {
+  height: 100%;
+  background: var(--primary-color);
+  border-radius: 2px;
+  transition: width 0.3s ease;
+}
+
+.plantings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.planting-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem;
+  background: var(--surface-background-alt);
+  border-radius: 0.5rem;
+}
+
+.tasks-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.task-card {
+  padding: 1rem;
+  background: var(--surface-background-alt);
+  border-radius: 0.5rem;
+  border-left: 4px solid;
+}
+
+.task-card.high { border-color: #f44336; }
+.task-card.medium { border-color: #FF9800; }
+.task-card.low { border-color: #4CAF50; }
+
+/* Resource Tracking Styles */
+.resource-tracking {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.efficiency-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.metric-card {
+  padding: 1.5rem;
+  background: var(--surface-background-alt);
+  border-radius: 0.5rem;
+  text-align: center;
+}
+
+.equipment-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1rem;
+}
+
+.equipment-card {
+  padding: 1rem;
+  background: var(--surface-background-alt);
+  border-radius: 0.5rem;
+}
+
+.equipment-card .status {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.equipment-card.operational .status { background: #4CAF50; color: white; }
+.equipment-card.maintenance .status { background: #FF9800; color: white; }
+.equipment-card.repair .status { background: #f44336; color: white; }
+
+.inventory-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.inventory-card {
+  padding: 1rem;
+  background: var(--surface-background-alt);
+  border-radius: 0.5rem;
+}
+
+.inventory-card .quantity {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0.5rem 0;
+}
+
+.inventory-card .unit {
+  font-size: 0.875rem;
+  color: var(--text-color-light);
+  margin-left: 0.25rem;
+}
+
+.reorder-alert {
+  display: inline-block;
+  padding: 0.25rem 0.5rem;
+  background: #f44336;
+  color: white;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+}
+
+/* Farm Analysis Styles */
+.farm-analysis {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.forecast-overview {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.total-forecast {
+  padding: 1.5rem;
+  background: var(--surface-background-alt);
+  border-radius: 0.5rem;
+  text-align: center;
+}
+
+.forecast-value {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 1rem 0;
+}
+
+.forecast-value .unit {
+  font-size: 1rem;
+  color: var(--text-color-light);
+  margin-left: 0.5rem;
+}
+
+.forecast-details {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.forecast-card {
+  padding: 1rem;
+  background: var(--surface-background-alt);
+  border-radius: 0.5rem;
+}
+
+.impact-factors {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.cost-overview {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.total-costs {
+  padding: 1.5rem;
+  background: var(--surface-background-alt);
+  border-radius: 0.5rem;
+  text-align: center;
+}
+
+.cost-value {
+  font-size: 2rem;
+  font-weight: 600;
+  margin: 1rem 0;
+}
+
+.cost-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.metric {
+  padding: 1rem;
+  background: var(--surface-background-alt);
+  border-radius: 0.5rem;
+  text-align: center;
+}
+
+.cost-breakdown,
+.monthly-trends {
+  padding: 1.5rem;
+  background: var(--surface-background-alt);
+  border-radius: 0.5rem;
+  margin-top: 1.5rem;
+}

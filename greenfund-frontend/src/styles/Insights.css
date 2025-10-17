@@ -1,0 +1,251 @@
+/* Insights.css */
+
+.insights-page {
+  width: 100%;
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Header */
+.insights-header {
+  margin-bottom: var(--sp-8);
+}
+
+.insights-title {
+  font-size: var(--fs-3xl);
+  font-weight: var(--fw-bold);
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.insights-desc {
+  font-size: var(--fs-lg);
+  color: var(--text-secondary);
+  margin-top: var(--sp-2);
+}
+
+/* Grid Layout */
+.insights-row {
+  display: grid;
+  gap: var(--sp-6);
+  margin-bottom: var(--sp-6);
+}
+
+.insights-row:last-child {
+  margin-bottom: 0;
+}
+
+@media (min-width: 768px) {
+  .insights-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .insights-col-wide {
+    grid-column: span 2;
+  }
+}
+
+/* Cards */
+.insights-card {
+  background-color: var(--background-secondary);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-light);
+  padding: var(--sp-6);
+  height: 100%;
+  transition: all var(--transition-base);
+}
+
+.insights-card:hover {
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-2px);
+}
+
+.insights-card-title {
+  font-size: var(--fs-xl);
+  font-weight: var(--fw-semibold);
+  color: var(--text-primary);
+  margin: 0 0 var(--sp-4);
+  display: flex;
+  align-items: center;
+  gap: var(--sp-2);
+}
+
+/* Charts Customization */
+.recharts-cartesian-grid-horizontal line,
+.recharts-cartesian-grid-vertical line {
+  stroke: var(--border-light);
+}
+
+.recharts-tooltip-wrapper {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.recharts-default-tooltip {
+  background-color: var(--background-secondary) !important;
+  border: 1px solid var(--border-light) !important;
+  border-radius: var(--radius-lg);
+  padding: var(--sp-3) var(--sp-4) !important;
+  box-shadow: var(--shadow-lg);
+}
+
+.recharts-tooltip-label {
+  color: var(--text-primary) !important;
+  font-weight: var(--fw-medium);
+  margin-bottom: var(--sp-2);
+}
+
+.recharts-tooltip-item {
+  color: var(--text-secondary) !important;
+  font-size: var(--fs-sm);
+}
+
+.recharts-tooltip-item-name {
+  color: var(--text-primary) !important;
+}
+
+.recharts-tooltip-item-value {
+  color: var(--primary-green-500) !important;
+  font-weight: var(--fw-medium);
+}
+
+/* Line Chart */
+.recharts-line-dot {
+  fill: var(--primary-green-500);
+  stroke: var(--background-secondary);
+  stroke-width: 2;
+}
+
+.recharts-line {
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.1));
+}
+
+/* Bar Chart */
+.recharts-bar-rectangle {
+  transition: opacity var(--transition-base);
+}
+
+.recharts-bar-rectangle:hover {
+  opacity: 0.8;
+}
+
+/* Pie Chart */
+.recharts-sector {
+  transition: opacity var(--transition-base);
+}
+
+.recharts-sector:hover {
+  opacity: 0.8;
+}
+
+/* Chart Labels */
+.recharts-text.recharts-label {
+  fill: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+.recharts-cartesian-axis-tick-value {
+  fill: var(--text-secondary);
+  font-size: var(--fs-sm);
+}
+
+/* Recommendations List */
+.insights-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+}
+
+.insights-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--sp-3);
+  color: var(--text-primary);
+  line-height: var(--lh-relaxed);
+  padding: var(--sp-3);
+  background-color: var(--background-tertiary);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-base);
+}
+
+.insights-list li:hover {
+  background-color: var(--primary-green-50);
+  transform: translateX(var(--sp-1));
+}
+
+.insights-list li::before {
+  content: "✦";
+  color: var(--primary-green-500);
+  font-size: var(--fs-lg);
+  line-height: 1;
+}
+
+/* Loading State */
+.insights-loading {
+  text-align: center;
+  padding: var(--sp-12);
+  color: var(--text-secondary);
+}
+
+.insights-loading__icon {
+  font-size: var(--fs-5xl);
+  margin-bottom: var(--sp-4);
+  animation: spin 1s linear infinite;
+}
+
+/* Error State */
+.insights-error {
+  text-align: center;
+  padding: var(--sp-12);
+  color: var(--danger-500);
+}
+
+.insights-error__icon {
+  font-size: var(--fs-5xl);
+  margin-bottom: var(--sp-4);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Dark Mode Adjustments */
+@media (prefers-color-scheme: dark) {
+  .recharts-cartesian-grid-horizontal line,
+  .recharts-cartesian-grid-vertical line {
+    stroke: var(--border-medium);
+  }
+
+  .recharts-default-tooltip {
+    background-color: var(--gray-800) !important;
+    border-color: var(--border-medium) !important;
+  }
+
+  .insights-list li:hover {
+    background-color: var(--primary-green-900);
+  }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .insights-header {
+    text-align: center;
+  }
+
+  .insights-card {
+    padding: var(--sp-4);
+  }
+
+  .insights-list li {
+    padding: var(--sp-2);
+  }
+}

@@ -1,0 +1,237 @@
+.soil-health-dashboard {
+  background: var(--surface-2);
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.dashboard-tabs {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.5rem;
+}
+
+.dashboard-tabs .tab {
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  background: var(--surface-3);
+  color: var(--text-2);
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.dashboard-tabs .tab:hover {
+  background: var(--surface-4);
+}
+
+.dashboard-tabs .tab.active {
+  background: var(--primary);
+  color: white;
+}
+
+.dashboard-content {
+  position: relative;
+  min-height: 400px;
+}
+
+/* Soil Map Styles */
+.soil-map-container {
+  position: relative;
+  height: 600px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.soil-map {
+  width: 100%;
+  height: 100%;
+}
+
+.map-legend {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: var(--shadow-md);
+}
+
+.legend-gradient {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.legend-gradient .gradient {
+  width: 150px;
+  height: 10px;
+  background: linear-gradient(to right, #ff0000, #ffff00, #00ff00);
+  border-radius: 5px;
+}
+
+/* Trends Analysis Styles */
+.trends-analysis {
+  display: grid;
+  gap: 2rem;
+}
+
+.trends-overview {
+  padding: 1.5rem;
+  background: var(--surface-3);
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.trend-indicator {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  text-transform: capitalize;
+  font-weight: bold;
+}
+
+.trend-indicator.improving {
+  background: var(--success-light);
+  color: var(--success);
+}
+
+.trend-indicator.declining {
+  background: var(--error-light);
+  color: var(--error);
+}
+
+.metrics-trends {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.metric-chart {
+  padding: 1.5rem;
+  background: var(--surface-3);
+  border-radius: 12px;
+}
+
+/* Regional Comparison Styles */
+.regional-comparison {
+  padding: 1.5rem;
+  background: var(--surface-3);
+  border-radius: 12px;
+}
+
+.comparison-metrics {
+  display: grid;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+
+.comparison-metric {
+  padding: 1.5rem;
+  background: var(--surface-4);
+  border-radius: 8px;
+}
+
+.comparison-gauges {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  margin: 1rem 0;
+}
+
+.gauge-container {
+  text-align: center;
+}
+
+.gauge-container label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: var(--text-2);
+}
+
+.percentile {
+  text-align: center;
+  color: var(--text-2);
+  margin-top: 1rem;
+  font-style: italic;
+}
+
+/* Recommendations Styles */
+.recommendations-list {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.recommendation-card {
+  padding: 1.5rem;
+  background: var(--surface-3);
+  border-radius: 12px;
+  border-left: 4px solid;
+}
+
+.recommendation-card.high {
+  border-color: var(--error);
+}
+
+.recommendation-card.medium {
+  border-color: var(--warning);
+}
+
+.recommendation-card.low {
+  border-color: var(--success);
+}
+
+.rec-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.rec-header h4 {
+  margin: 0;
+  color: var(--text-1);
+}
+
+.priority-badge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 12px;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+}
+
+.recommendation-card.high .priority-badge {
+  background: var(--error-light);
+  color: var(--error);
+}
+
+.recommendation-card.medium .priority-badge {
+  background: var(--warning-light);
+  color: var(--warning);
+}
+
+.recommendation-card.low .priority-badge {
+  background: var(--success-light);
+  color: var(--success);
+}
+
+.rec-content {
+  color: var(--text-2);
+}
+
+.rec-content p {
+  margin: 0.5rem 0;
+}
+
+.rec-content .impact {
+  margin-top: 1rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--border);
+}
